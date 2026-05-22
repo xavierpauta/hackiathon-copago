@@ -1,33 +1,77 @@
 import { create } from "zustand"
 import type {
   Branding,
-  Message,
   ToolCallLog,
   TriageResult,
 } from "@/lib/api/types"
 
-// TODO: implementar acciones reales en Fase 7
-interface ChatState {
-  messages: Message[]
-  isStreaming: boolean
-  toolLog: ToolCallLog[]
-  branding: Branding | null
-  triage: TriageResult | null
-  reset: () => void
+export interface ChatTurn {
+  id: string
+  role: "user" | "assistant"
+  content: string
+  timestamp: number
+  toolLog?: ToolCallLog[]
+  triage?: TriageResult | null
 }
 
-export const useChatStore = create<ChatState>((set) => ({
-  messages: [],
-  isStreaming: false,
-  toolLog: [],
+interface ChatState {
+  turns: ChatTurn[]
+  isLoading: boolean
+  branding: Branding | null
+  triage: TriageResult | null
+  addUserTurn: (content: string) => void
+  addAssistantTurn: (
+    content: string,
+    extras?: { toolLog?: ToolCallLog[]; triage?: TriageResult | null },
+  ) => void
+  setLoading: (loading: boolean) => void
+  setBranding: (branding: Branding | null) => void
+  setTriage: (triage: TriageResult | null) => void
+  reset: () => void
+  getMessagesForApi: () => Array<{ role: "user" | "assistant"; content: string }>
+}
+
+export const useChatStore = create<ChatState>((set, get) => ({
+  turns: [],
+  isLoading: false,
   branding: null,
   triage: null,
+  addUserTurn: (content) =>
+    set((s) => ({
+      turns: [
+        ...s.turns,
+        {
+          id: crypto.randomUUID(),
+          role: "user",
+          content,
+          timestamp: Date.now(),
+        },
+      ],
+    })),
+  addAssistantTurn: (content, extras) =>
+    set((s) => ({
+      turns: [
+        ...s.turns,
+        {
+          id: crypto.randomUUID(),
+          role: "assistant",
+          content,
+          timestamp: Date.now(),
+          toolLog: extras?.toolLog,
+          triage: extras?.triage ?? null,
+        },
+      ],
+    })),
+  setLoading: (loading) => set({ isLoading: loading }),
+  setBranding: (branding) => set({ branding }),
+  setTriage: (triage) => set({ triage }),
   reset: () =>
     set({
-      messages: [],
-      isStreaming: false,
-      toolLog: [],
+      turns: [],
+      isLoading: false,
       branding: null,
       triage: null,
     }),
+  getMessagesForApi: () =>
+    get().turns.map((t) => ({ role: t.role, content: t.content })),
 }))

@@ -305,7 +305,7 @@ class ToolCallLog(BaseModel):
 
     name: str
     arguments: dict
-    result_resumen: str
+    result: dict | list | str | int | float | bool | None = None
     duration_ms: int = 0
 
 

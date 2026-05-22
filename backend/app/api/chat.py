@@ -42,7 +42,7 @@ async def chat(
         ToolCallLog(
             name=entry["tool"],
             arguments=entry.get("args") or {},
-            result_resumen=_resumen(entry.get("result")),
+            result=_normalize_result(entry.get("result")),
             duration_ms=entry.get("ms", 0),
         )
         for entry in result.tool_log
@@ -58,9 +58,10 @@ async def chat(
     )
 
 
-def _resumen(result: object | None) -> str:
-    """Recorta el resultado a 300 chars para el log de developer."""
-    if result is None:
-        return ""
-    s = str(result)
-    return s if len(s) <= 300 else s[:297] + "..."
+def _normalize_result(value: object | None) -> object:
+    if value is None:
+        return None
+    dump = getattr(value, "model_dump", None)
+    if callable(dump):
+        return dump(mode="json", by_alias=True)
+    return value
