@@ -1,0 +1,29 @@
+{
+  "1234567890": {
+    "idAfiliado": "1234567890",
+    "titular": "María Andrade",
+    "fechaNacimiento": "1985-03-12",
+    "fechaInicioVigencia": "2025-01-15",
+    "ciudad": "Guayaquil",
+    "planCodigo": "salud_total_50k",
+    "aseguradoraCodigo": "del_sur"
+  },
+  "2345678901": {
+    "idAfiliado": "2345678901",
+    "titular": "Carlos Vélez",
+    "fechaNacimiento": "1978-08-22",
+    "fechaInicioVigencia": "2026-02-01",
+    "ciudad": "Quito",
+    "planCodigo": "esencial_30k",
+    "aseguradoraCodigo": "del_sur"
+  },
+  "3456789012": {
+    "idAfiliado": "3456789012",
+    "titular": "Lucía Moreira",
+    "fechaNacimiento": "1990-11-04",
+    "fechaInicioVigencia": "2024-06-10",
+    "ciudad": "Guayaquil",
+    "planCodigo": "elite_150k",
+    "aseguradoraCodigo": "del_sur"
+  }
+}

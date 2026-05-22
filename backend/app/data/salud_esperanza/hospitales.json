@@ -1,0 +1,155 @@
+{
+  "monte_sinai": {
+    "id": "monte_sinai",
+    "nombre": "Hospital Monte Sinaí",
+    "ciudad": "Cuenca",
+    "direccion": "Miguel Cordero 6-111 y Av. Solano",
+    "telefono": "(07) 288-5595",
+    "tierRed": "preferente",
+    "tieneEmergencia24h": true,
+    "aceptaIess": false,
+    "especialidades": [
+      "cardiologia", "gastroenterologia", "dermatologia", "traumatologia",
+      "ginecologia", "cirugia_general", "pediatria", "oftalmologia"
+    ],
+    "tarifas": {
+      "consulta_cardiologia": 55,
+      "consulta_traumatologia": 50,
+      "consulta_ginecologia": 50,
+      "consulta_dermatologia": 50,
+      "consulta_pediatria": 45,
+      "consulta_oftalmologia": 45,
+      "consulta_gastro": 55,
+      "tac": 380,
+      "rmn_rodilla": 500,
+      "ecografia": 70,
+      "endoscopia": 380,
+      "colecistectomia": 2800,
+      "herniorrafia": 2500,
+      "cesarea": 2400,
+      "parto_normal": 2000,
+      "artroscopia_rodilla": 3500
+    }
+  },
+  "santa_ines": {
+    "id": "santa_ines",
+    "nombre": "Hospital Santa Inés",
+    "ciudad": "Cuenca",
+    "direccion": "Av. Daniel Córdova y Agustín Cueva",
+    "telefono": "(07) 281-7888",
+    "tierRed": "preferente",
+    "tieneEmergencia24h": true,
+    "aceptaIess": false,
+    "especialidades": [
+      "cardiologia", "gastroenterologia", "dermatologia", "traumatologia",
+      "ginecologia", "cirugia_general", "pediatria"
+    ],
+    "tarifas": {
+      "consulta_cardiologia": 50,
+      "consulta_traumatologia": 45,
+      "consulta_ginecologia": 45,
+      "consulta_dermatologia": 45,
+      "consulta_pediatria": 40,
+      "consulta_gastro": 50,
+      "tac": 360,
+      "rmn_rodilla": 480,
+      "ecografia": 65,
+      "endoscopia": 360,
+      "colecistectomia": 2600,
+      "herniorrafia": 2300,
+      "cesarea": 2200,
+      "parto_normal": 1900,
+      "artroscopia_rodilla": 3200
+    }
+  },
+  "alcivar": {
+    "id": "alcivar",
+    "nombre": "Hospital Alcívar",
+    "ciudad": "Guayaquil",
+    "direccion": "Coronel 2301 y Azuay",
+    "telefono": "(04) 372-0100",
+    "tierRed": "participante",
+    "tieneEmergencia24h": true,
+    "aceptaIess": false,
+    "especialidades": [
+      "cardiologia", "gastroenterologia", "dermatologia", "traumatologia",
+      "ginecologia", "cirugia_general", "pediatria"
+    ],
+    "tarifas": {
+      "consulta_cardiologia": 55,
+      "consulta_traumatologia": 60,
+      "consulta_ginecologia": 55,
+      "consulta_dermatologia": 55,
+      "consulta_pediatria": 50,
+      "consulta_gastro": 60,
+      "tac": 380,
+      "rmn_rodilla": 520,
+      "ecografia": 80,
+      "endoscopia": 420,
+      "colecistectomia": 3200,
+      "cesarea": 2800,
+      "parto_normal": 2400,
+      "artroscopia_rodilla": 4200
+    }
+  },
+  "metropolitano": {
+    "id": "metropolitano",
+    "nombre": "Hospital Metropolitano",
+    "ciudad": "Quito",
+    "direccion": "Av. Mariana de Jesús s/n y Nicolás Arteta",
+    "telefono": "(02) 399-8000",
+    "tierRed": "participante",
+    "tieneEmergencia24h": true,
+    "aceptaIess": false,
+    "especialidades": [
+      "cardiologia", "gastroenterologia", "dermatologia", "traumatologia",
+      "ginecologia", "cirugia_general", "pediatria", "oftalmologia"
+    ],
+    "tarifas": {
+      "consulta_cardiologia": 65,
+      "consulta_traumatologia": 70,
+      "consulta_ginecologia": 65,
+      "consulta_dermatologia": 65,
+      "consulta_pediatria": 60,
+      "consulta_oftalmologia": 65,
+      "consulta_gastro": 70,
+      "tac": 450,
+      "rmn_rodilla": 600,
+      "ecografia": 100,
+      "endoscopia": 470,
+      "colecistectomia": 3500,
+      "cesarea": 3300,
+      "parto_normal": 2900,
+      "artroscopia_rodilla": 4500
+    }
+  },
+  "vozandes": {
+    "id": "vozandes",
+    "nombre": "Hospital Vozandes",
+    "ciudad": "Quito",
+    "direccion": "Villalengua Oe2-37 y Av. 10 de Agosto",
+    "telefono": "(02) 226-2142",
+    "tierRed": "preferente",
+    "tieneEmergencia24h": true,
+    "aceptaIess": false,
+    "especialidades": [
+      "cardiologia", "gastroenterologia", "traumatologia", "ginecologia",
+      "cirugia_general", "pediatria"
+    ],
+    "tarifas": {
+      "consulta_cardiologia": 60,
+      "consulta_traumatologia": 55,
+      "consulta_ginecologia": 50,
+      "consulta_pediatria": 50,
+      "consulta_gastro": 55,
+      "tac": 400,
+      "rmn_rodilla": 500,
+      "ecografia": 85,
+      "endoscopia": 400,
+      "colecistectomia": 2900,
+      "cesarea": 2500,
+      "parto_normal": 2200,
+      "artroscopia_rodilla": 3500
+    }
+  }
+}

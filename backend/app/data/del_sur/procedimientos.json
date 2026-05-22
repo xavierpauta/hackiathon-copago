@@ -1,0 +1,151 @@
+{
+  "consulta_cardiologia": {
+    "codigo": "consulta_cardiologia",
+    "nombre": "Consulta de cardiología",
+    "especialidad": "cardiologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta cardiologo", "chequeo cardiaco", "cita cardiologia"]
+  },
+  "consulta_traumatologia": {
+    "codigo": "consulta_traumatologia",
+    "nombre": "Consulta de traumatología",
+    "especialidad": "traumatologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta traumatologo", "consulta rodilla", "consulta espalda"]
+  },
+  "consulta_ginecologia": {
+    "codigo": "consulta_ginecologia",
+    "nombre": "Consulta de ginecología",
+    "especialidad": "ginecologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta ginecologa", "ginecologo"]
+  },
+  "consulta_dermatologia": {
+    "codigo": "consulta_dermatologia",
+    "nombre": "Consulta de dermatología",
+    "especialidad": "dermatologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta dermatologa", "dermatologo"]
+  },
+  "consulta_pediatria": {
+    "codigo": "consulta_pediatria",
+    "nombre": "Consulta de pediatría",
+    "especialidad": "pediatria",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta pediatra"]
+  },
+  "consulta_oftalmologia": {
+    "codigo": "consulta_oftalmologia",
+    "nombre": "Consulta de oftalmología",
+    "especialidad": "oftalmologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta oftalmologo", "consulta ojos"]
+  },
+  "consulta_gastro": {
+    "codigo": "consulta_gastro",
+    "nombre": "Consulta de gastroenterología",
+    "especialidad": "gastroenterologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta gastroenterologo"]
+  },
+  "consulta_neurologia": {
+    "codigo": "consulta_neurologia",
+    "nombre": "Consulta de neurología",
+    "especialidad": "neurologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["consulta neurologo"]
+  },
+  "tac": {
+    "codigo": "tac",
+    "nombre": "Tomografía axial computarizada (TAC)",
+    "especialidad": "neurologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["tomografia", "tac cerebral", "tac abdominal"]
+  },
+  "rmn": {
+    "codigo": "rmn",
+    "nombre": "Resonancia magnética nuclear",
+    "especialidad": "neurologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["resonancia", "rmn"]
+  },
+  "rmn_rodilla": {
+    "codigo": "rmn_rodilla",
+    "nombre": "Resonancia magnética de rodilla",
+    "especialidad": "traumatologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["resonancia de rodilla", "resonancia rodilla"]
+  },
+  "ecografia": {
+    "codigo": "ecografia",
+    "nombre": "Ecografía",
+    "especialidad": "gastroenterologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["ecografia abdominal", "eco"]
+  },
+  "endoscopia": {
+    "codigo": "endoscopia",
+    "nombre": "Endoscopía digestiva alta",
+    "especialidad": "gastroenterologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["endoscopia digestiva"]
+  },
+  "colecistectomia": {
+    "codigo": "colecistectomia",
+    "nombre": "Cirugía de vesícula (colecistectomía)",
+    "especialidad": "cirugia_general",
+    "tipo": "hospitalario",
+    "sinonimos": ["operacion vesicula", "cirugia vesicula", "calculos vesicula"]
+  },
+  "herniorrafia": {
+    "codigo": "herniorrafia",
+    "nombre": "Cirugía de hernia (herniorrafia)",
+    "especialidad": "cirugia_general",
+    "tipo": "hospitalario",
+    "sinonimos": ["operacion hernia", "cirugia hernia"]
+  },
+  "apendicectomia": {
+    "codigo": "apendicectomia",
+    "nombre": "Cirugía de apendicitis (apendicectomía)",
+    "especialidad": "cirugia_general",
+    "tipo": "hospitalario",
+    "sinonimos": ["operacion apendice", "cirugia apendicitis"]
+  },
+  "cesarea": {
+    "codigo": "cesarea",
+    "nombre": "Cesárea",
+    "especialidad": "ginecologia",
+    "tipo": "hospitalario",
+    "sinonimos": ["operacion cesarea"],
+    "requiereCarencia": "maternidad"
+  },
+  "parto_normal": {
+    "codigo": "parto_normal",
+    "nombre": "Parto normal",
+    "especialidad": "ginecologia",
+    "tipo": "hospitalario",
+    "sinonimos": ["parto"],
+    "requiereCarencia": "maternidad"
+  },
+  "artroscopia_rodilla": {
+    "codigo": "artroscopia_rodilla",
+    "nombre": "Artroscopía de rodilla",
+    "especialidad": "traumatologia",
+    "tipo": "hospitalario",
+    "sinonimos": ["operacion rodilla", "artroscopia"]
+  },
+  "bypass_coronario": {
+    "codigo": "bypass_coronario",
+    "nombre": "Bypass coronario",
+    "especialidad": "cardiologia",
+    "tipo": "hospitalario",
+    "sinonimos": ["bypass corazon", "revascularizacion coronaria"]
+  },
+  "biopsia_piel": {
+    "codigo": "biopsia_piel",
+    "nombre": "Biopsia de piel",
+    "especialidad": "dermatologia",
+    "tipo": "ambulatorio",
+    "sinonimos": ["biopsia cutanea"]
+  }
+}

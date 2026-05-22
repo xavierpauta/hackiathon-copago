@@ -1,0 +1,55 @@
+{
+  "esencial_30k": {
+    "planCodigo": "esencial_30k",
+    "planNombre": "Esencial 30K",
+    "aseguradoraCodigo": "del_sur",
+    "tipoCopago": "porcentual",
+    "sumaAsegurada": 30000,
+    "deducibleAnual": 1500,
+    "deducibleConsumido": 250,
+    "copagoAmbulatorioPct": 0.35,
+    "copagoHospitalarioPct": 0.30,
+    "topeCopagoHospitalario": 3000,
+    "ajusteTierParticipante": 1.5,
+    "carencias": {
+      "maternidad": "2026-12-01",
+      "cesarea": "2026-12-01"
+    },
+    "exclusiones": ["cirugia_estetica", "estetica", "tratamiento_experimental"],
+    "preexistencias": []
+  },
+  "salud_total_50k": {
+    "planCodigo": "salud_total_50k",
+    "planNombre": "Salud Total 50K",
+    "aseguradoraCodigo": "del_sur",
+    "tipoCopago": "porcentual",
+    "sumaAsegurada": 50000,
+    "deducibleAnual": 500,
+    "deducibleConsumido": 350,
+    "copagoAmbulatorioPct": 0.25,
+    "copagoHospitalarioPct": 0.10,
+    "topeCopagoHospitalario": 1500,
+    "ajusteTierParticipante": 1.5,
+    "carencias": {
+      "maternidad": "2026-07-01"
+    },
+    "exclusiones": ["cirugia_estetica", "estetica"],
+    "preexistencias": ["hipertension"]
+  },
+  "elite_150k": {
+    "planCodigo": "elite_150k",
+    "planNombre": "Élite 150K",
+    "aseguradoraCodigo": "del_sur",
+    "tipoCopago": "porcentual",
+    "sumaAsegurada": 150000,
+    "deducibleAnual": 200,
+    "deducibleConsumido": 200,
+    "copagoAmbulatorioPct": 0.10,
+    "copagoHospitalarioPct": 0.0,
+    "topeCopagoHospitalario": 500,
+    "ajusteTierParticipante": 1.5,
+    "carencias": {},
+    "exclusiones": ["cirugia_estetica", "estetica"],
+    "preexistencias": []
+  }
+}

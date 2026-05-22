@@ -1,0 +1,29 @@
+{
+  "9876543210": {
+    "idAfiliado": "9876543210",
+    "titular": "Ana Beltrán",
+    "fechaNacimiento": "1992-06-18",
+    "fechaInicioVigencia": "2025-09-01",
+    "ciudad": "Cuenca",
+    "planCodigo": "plan_basico",
+    "aseguradoraCodigo": "salud_esperanza"
+  },
+  "8888888888": {
+    "idAfiliado": "8888888888",
+    "titular": "Daniel Soria",
+    "fechaNacimiento": "1980-04-09",
+    "fechaInicioVigencia": "2024-11-20",
+    "ciudad": "Guayaquil",
+    "planCodigo": "plan_completo",
+    "aseguradoraCodigo": "salud_esperanza"
+  },
+  "7777777777": {
+    "idAfiliado": "7777777777",
+    "titular": "Patricia Endara",
+    "fechaNacimiento": "1995-01-22",
+    "fechaInicioVigencia": "2025-03-15",
+    "ciudad": "Quito",
+    "planCodigo": "plan_familiar",
+    "aseguradoraCodigo": "salud_esperanza"
+  }
+}
