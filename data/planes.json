@@ -1,0 +1,44 @@
+{
+  "1234567890": {
+    "id_afiliado": "1234567890",
+    "titular": "María Andrade",
+    "plan": "Esencial 30K",
+    "suma_asegurada": 30000,
+    "deducible_anual": 800,
+    "deducible_consumido": 0,
+    "copago_ambulatorio_pct": 30,
+    "copago_hospitalario_pct": 20,
+    "tope_copago_hospitalario": 3000,
+    "carencias": { "maternidad": "2026-12-01", "cirugia_electiva": "2026-08-15" },
+    "exclusiones": ["cirugia_estetica", "tratamiento_experimental"],
+    "preexistencias": []
+  },
+  "0987654321": {
+    "id_afiliado": "0987654321",
+    "titular": "Carlos Vélez",
+    "plan": "Salud Total 50K",
+    "suma_asegurada": 50000,
+    "deducible_anual": 500,
+    "deducible_consumido": 350,
+    "copago_ambulatorio_pct": 20,
+    "copago_hospitalario_pct": 10,
+    "tope_copago_hospitalario": 1500,
+    "carencias": { "maternidad": "2026-07-01" },
+    "exclusiones": ["cirugia_estetica"],
+    "preexistencias": ["hipertension"]
+  },
+  "1102030405": {
+    "id_afiliado": "1102030405",
+    "titular": "Lucía Moreira",
+    "plan": "Élite 150K",
+    "suma_asegurada": 150000,
+    "deducible_anual": 200,
+    "deducible_consumido": 200,
+    "copago_ambulatorio_pct": 10,
+    "copago_hospitalario_pct": 0,
+    "tope_copago_hospitalario": 500,
+    "carencias": {},
+    "exclusiones": ["cirugia_estetica"],
+    "preexistencias": []
+  }
+}

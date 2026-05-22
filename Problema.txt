@@ -1,0 +1,18 @@
+INTRODUCCIÓN 
+Antes de completar tu registro al hackIAthon, queremos conocer su capacidad de análisis, 
+criterio técnico y ejecución con herramientas de IA, debes desarrollar una solución funcional. 
+
+Una vez listo, envía tus entregables al correo: hackiathon@viamatica.com,  
+Detalle de los entregables:  
+● Enlace público del agente funcional 
+● Enlace del repositorio en GitHub o GitLab
+
+Estimador Agéntico de Copago y Cobertura para el Paciente:
+
+Descripción: Un agente conversacional que ayude al paciente a entender su beneficio antes 
+de atenderse. El paciente ingresa su síntoma, el agente sugiere la especialidad en el hospital y, 
+cruzando datos con su plan de seguro, le indica exactamente cuánto será su copago y qué 
+hospital de la red le conviene más económicamente
+
+
+Dato extra: Uno de los esponsors es justamente una aseguradora.

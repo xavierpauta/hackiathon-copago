@@ -1,0 +1,22 @@
+{
+  "especialidades": {
+    "cardiologia": ["dolor de pecho", "presion en el pecho", "palpitaciones", "corazon acelerado", "presion alta", "taquicardia"],
+    "gastroenterologia": ["dolor abdominal", "dolor de barriga", "acidez", "reflujo", "nauseas", "vomito", "diarrea", "estrenimiento", "gastritis", "dolor de estomago"],
+    "dermatologia": ["mancha en la piel", "lunar", "sarpullido", "roncha", "comezon", "picazon", "acne", "bulto en la piel", "erupcion"],
+    "traumatologia": ["dolor de rodilla", "dolor de espalda", "esguince", "fractura", "dolor articular", "dolor de hombro", "lesion deportiva", "torcedura"],
+    "ginecologia": ["embarazo", "control prenatal", "sangrado vaginal", "dolor menstrual", "menstruacion", "anticonceptivo", "flujo"],
+    "neumologia": ["tos", "tos persistente", "falta de aire", "dificultad para respirar", "asma", "flemas", "silbido al respirar"],
+    "neurologia": ["dolor de cabeza", "migrana", "mareo", "hormigueo", "convulsiones leves", "perdida de memoria", "vertigo"]
+  },
+  "emergencia": [
+    "no puedo respirar", "no puedo respirar bien", "dolor de pecho intenso", "dolor de pecho fuerte",
+    "me falta el aire de repente", "desmayo", "perdi el conocimiento", "convulsion", "convulsionando",
+    "sangrado abundante", "sangrado que no para", "hemorragia", "no siento un lado del cuerpo",
+    "no puedo mover", "se me dobla la cara", "infarto", "derrame", "accidente grave", "fractura expuesta",
+    "intoxicacion", "alergia severa", "no responde", "labios morados"
+  ],
+  "salud_mental": [
+    "quiero hacerme dano", "quiero hacerme dano", "no quiero vivir", "quiero morir",
+    "pensamientos suicidas", "me quiero matar", "ya no aguanto vivir"
+  ]
+}

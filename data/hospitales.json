@@ -1,0 +1,78 @@
+{
+  "alcivar": {
+    "id": "alcivar",
+    "nombre": "Hospital Alcívar",
+    "ciudad": "Guayaquil",
+    "tier": "A",
+    "especialidades": ["cardiologia", "gastroenterologia", "dermatologia", "traumatologia", "ginecologia", "neumologia", "neurologia", "cirugia_general"],
+    "tarifas": {
+      "consulta_cardiologia": 65, "ecocardiograma": 180, "consulta_gastro": 60, "endoscopia": 420,
+      "colecistectomia": 4500, "consulta_dermatologia": 55, "biopsia_piel": 240,
+      "consulta_traumatologia": 60, "resonancia_rodilla": 520, "consulta_ginecologia": 55,
+      "parto_normal": 2800, "consulta_neumologia": 60, "consulta_neurologia": 70, "apendicectomia": 3900
+    }
+  },
+  "omni": {
+    "id": "omni",
+    "nombre": "Omni Hospital",
+    "ciudad": "Guayaquil",
+    "tier": "A",
+    "especialidades": ["cardiologia", "gastroenterologia", "dermatologia", "traumatologia", "ginecologia", "cirugia_general"],
+    "tarifas": {
+      "consulta_cardiologia": 70, "ecocardiograma": 200, "consulta_gastro": 65, "endoscopia": 450,
+      "colecistectomia": 3800, "consulta_dermatologia": 60, "biopsia_piel": 260,
+      "consulta_traumatologia": 65, "resonancia_rodilla": 560, "consulta_ginecologia": 60,
+      "parto_normal": 3100, "apendicectomia": 3500
+    }
+  },
+  "kennedy": {
+    "id": "kennedy",
+    "nombre": "Clínica Kennedy",
+    "ciudad": "Guayaquil",
+    "tier": "B",
+    "especialidades": ["cardiologia", "gastroenterologia", "dermatologia", "traumatologia", "ginecologia", "neumologia", "neurologia"],
+    "tarifas": {
+      "consulta_cardiologia": 50, "ecocardiograma": 150, "consulta_gastro": 50, "endoscopia": 380,
+      "colecistectomia": 4200, "consulta_dermatologia": 45, "biopsia_piel": 210,
+      "consulta_traumatologia": 50, "resonancia_rodilla": 480, "consulta_ginecologia": 45,
+      "parto_normal": 2500, "consulta_neumologia": 50, "consulta_neurologia": 60
+    }
+  },
+  "metropolitano": {
+    "id": "metropolitano",
+    "nombre": "Hospital Metropolitano",
+    "ciudad": "Quito",
+    "tier": "A",
+    "especialidades": ["cardiologia", "gastroenterologia", "dermatologia", "traumatologia", "ginecologia", "neumologia", "neurologia", "cirugia_general"],
+    "tarifas": {
+      "consulta_cardiologia": 75, "ecocardiograma": 210, "consulta_gastro": 70, "endoscopia": 470,
+      "colecistectomia": 4800, "consulta_dermatologia": 65, "biopsia_piel": 280,
+      "consulta_traumatologia": 70, "resonancia_rodilla": 600, "consulta_ginecologia": 65,
+      "parto_normal": 3300, "consulta_neumologia": 70, "consulta_neurologia": 80, "apendicectomia": 4200
+    }
+  },
+  "vozandes": {
+    "id": "vozandes",
+    "nombre": "Hospital Vozandes",
+    "ciudad": "Quito",
+    "tier": "B",
+    "especialidades": ["cardiologia", "gastroenterologia", "traumatologia", "ginecologia", "neumologia", "cirugia_general"],
+    "tarifas": {
+      "consulta_cardiologia": 55, "ecocardiograma": 160, "consulta_gastro": 55, "endoscopia": 400,
+      "colecistectomia": 3500, "consulta_traumatologia": 55, "resonancia_rodilla": 500,
+      "consulta_ginecologia": 50, "parto_normal": 2400, "consulta_neumologia": 55, "apendicectomia": 3200
+    }
+  },
+  "delosvalles": {
+    "id": "delosvalles",
+    "nombre": "Hospital de los Valles",
+    "ciudad": "Quito",
+    "tier": "B",
+    "especialidades": ["cardiologia", "dermatologia", "traumatologia", "ginecologia", "neurologia", "cirugia_general"],
+    "tarifas": {
+      "consulta_cardiologia": 60, "ecocardiograma": 170, "consulta_dermatologia": 50, "biopsia_piel": 220,
+      "consulta_traumatologia": 55, "resonancia_rodilla": 510, "consulta_ginecologia": 55,
+      "parto_normal": 2700, "consulta_neurologia": 65, "apendicectomia": 3600
+    }
+  }
+}

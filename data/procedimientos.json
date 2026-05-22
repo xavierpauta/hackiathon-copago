@@ -1,0 +1,16 @@
+{
+  "consulta_cardiologia": { "nombre": "Consulta de cardiología", "especialidad": "cardiologia", "tipo": "ambulatorio" },
+  "ecocardiograma": { "nombre": "Ecocardiograma", "especialidad": "cardiologia", "tipo": "ambulatorio" },
+  "consulta_gastro": { "nombre": "Consulta de gastroenterología", "especialidad": "gastroenterologia", "tipo": "ambulatorio" },
+  "endoscopia": { "nombre": "Endoscopía digestiva alta", "especialidad": "gastroenterologia", "tipo": "ambulatorio" },
+  "colecistectomia": { "nombre": "Cirugía de vesícula (colecistectomía)", "especialidad": "gastroenterologia", "tipo": "hospitalario" },
+  "consulta_dermatologia": { "nombre": "Consulta de dermatología", "especialidad": "dermatologia", "tipo": "ambulatorio" },
+  "biopsia_piel": { "nombre": "Biopsia de piel", "especialidad": "dermatologia", "tipo": "ambulatorio" },
+  "consulta_traumatologia": { "nombre": "Consulta de traumatología", "especialidad": "traumatologia", "tipo": "ambulatorio" },
+  "resonancia_rodilla": { "nombre": "Resonancia magnética de rodilla", "especialidad": "traumatologia", "tipo": "ambulatorio" },
+  "consulta_ginecologia": { "nombre": "Consulta de ginecología", "especialidad": "ginecologia", "tipo": "ambulatorio" },
+  "parto_normal": { "nombre": "Parto normal", "especialidad": "ginecologia", "tipo": "hospitalario" },
+  "consulta_neumologia": { "nombre": "Consulta de neumología", "especialidad": "neumologia", "tipo": "ambulatorio" },
+  "consulta_neurologia": { "nombre": "Consulta de neurología", "especialidad": "neurologia", "tipo": "ambulatorio" },
+  "apendicectomia": { "nombre": "Cirugía de apendicitis (apendicectomía)", "especialidad": "cirugia_general", "tipo": "hospitalario" }
+}
