@@ -1,12 +1,18 @@
 """Dependency factories para FastAPI.
 
-Fase 1+2 expone solo registry/settings. Fase 3+ agregará get_llm_provider
-y get_agent_runner.
+Fase 1+2 expone registry/settings. Fase 3 agrega LLM provider + agent runner
+(memoizados via `@lru_cache`).
 """
+from functools import lru_cache
+
 from fastapi import Depends, Request
 
+from app.agent.runner import AgentRunner
 from app.config import Settings, get_settings
-from app.engines.registry import EngineRegistry
+from app.engines.registry import EngineRegistry, get_default_registry
+from app.llm.anthropic_provider import AnthropicProvider
+from app.llm.base import LLMProvider
+from app.llm.openai_provider import OpenAIProvider
 
 
 def get_app_settings() -> Settings:
@@ -24,10 +30,42 @@ def get_registry(request: Request) -> EngineRegistry:
     return registry
 
 
-# Placeholders Fase 3 — se completan en LLM/Agent apply
-def get_llm_provider(settings: Settings = Depends(get_app_settings)):
-    raise NotImplementedError("LLM provider se cablea en Fase 3 (LLM + Agent runner).")
+@lru_cache(maxsize=1)
+def _build_llm_provider() -> LLMProvider:
+    """Construye el provider singleton según LLM_PROVIDER en settings."""
+    settings = get_settings()
+    provider = (settings.llm_provider or "openai").lower()
+    if provider == "openai":
+        return OpenAIProvider(
+            api_key=settings.openai_api_key,
+            model=settings.llm_model or "gpt-4o-mini",
+        )
+    if provider == "anthropic":
+        return AnthropicProvider(
+            api_key=settings.anthropic_api_key,
+            model=settings.llm_model or "claude-haiku-4-5-20251001",
+        )
+    raise ValueError(
+        f"LLM_PROVIDER desconocido: '{settings.llm_provider}'. Use 'openai' o 'anthropic'."
+    )
 
 
-def get_agent_runner(settings: Settings = Depends(get_app_settings)):
-    raise NotImplementedError("Agent runner se cablea en Fase 3.")
+@lru_cache(maxsize=1)
+def _build_agent_runner() -> AgentRunner:
+    """AgentRunner singleton (LLM + registry compartidos)."""
+    settings = get_settings()
+    llm = _build_llm_provider()
+    return AgentRunner(
+        llm=llm,
+        registry=get_default_registry(),
+        max_iterations=settings.agent_max_iters,
+        max_history=settings.agent_history_limit,
+    )
+
+
+def get_llm_provider(settings: Settings = Depends(get_app_settings)) -> LLMProvider:
+    return _build_llm_provider()
+
+
+def get_agent_runner(settings: Settings = Depends(get_app_settings)) -> AgentRunner:
+    return _build_agent_runner()

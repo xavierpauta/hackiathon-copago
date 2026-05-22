@@ -6,6 +6,9 @@ from fastapi import FastAPI
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.api.affiliates import router as affiliates_router
+from app.api.catalog import router as catalog_router
+from app.api.chat import router as chat_router
 from app.api.errors import (
     domain_error_handler,
     generic_error_handler,
@@ -73,6 +76,11 @@ def create_app() -> FastAPI:
             "engines": registry.codes() if registry else [],
             "version": app.version,
         }
+
+    # Routers de Fase 3+4
+    app.include_router(chat_router)
+    app.include_router(affiliates_router)
+    app.include_router(catalog_router)
 
     return app
 
